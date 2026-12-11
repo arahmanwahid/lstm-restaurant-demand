@@ -65,7 +65,7 @@ This implementation mirrors the technical architecture and preprocessing logic f
 ### Clone the repository
 
 ```bash
-git clone https://github.com/swanframe/lstm-restaurant-demand.git
+git clone https://github.com/arahmanwahid/lstm-restaurant-demand.git
 cd lstm-restaurant-demand
 ```
 
@@ -394,7 +394,7 @@ This installs the project in development mode so the `src` package is discoverab
 Maintainer: **Rahman**
 
 * Email: **[arahmanwahid@outlook.com](mailto:arahmanwahid@outlook.com)**
-* GitHub: **@swanframe**
+* GitHub: **@arahmanwahid**
 
 Issues and feature requests are welcome via the repository’s **Issues** tab.
 
